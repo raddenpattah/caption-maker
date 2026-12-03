@@ -3,6 +3,20 @@
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/),
 dan proyek ini mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [1.0.0] - 2026-12-03
+
+### Ditambahkan
+
+- Transkripsi Whisper word-level.
+- 12 preset caption.
+- Editor teks transkrip.
+- Ekspor ASS, SRT, VTT, TXT, dan JSON.
+- Burn-in caption permanen ke video melalui FFmpeg.
+- Preview CSS dan libass-wasm untuk tampilan WYSIWYG.
+- Pengelolaan model Whisper: melihat, mengimpor, dan menggunakan model lokal.
+- Antarmuka desktop berbasis Tauri.
+- Sideload FFmpeg dan FFprobe.
+
 ## [Unreleased]
 
 ### Ditambahkan
